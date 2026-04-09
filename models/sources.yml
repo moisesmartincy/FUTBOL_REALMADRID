@@ -1,0 +1,29 @@
+version: 2
+
+sources:
+  - name: compartido
+    database: DWH_REAL_MADRID
+    schema: COMPARTIDO
+    tables:
+      - name: DIM_JUGADOR
+      - name: DIM_TIEMPO
+      - name: DIM_EQUIPO
+      - name: DIM_PRODUCTO
+
+  - name: estrella3
+    database: DWH_REAL_MADRID
+    schema: ESTRELLA3
+    tables:
+      - name: DIM_SPONSOR
+      - name: DIM_PLATAFORMA
+      - name: DIM_TIPO_CONTRATO
+      - name: FACT_ENGAGEMENT_DIGITAL
+      - name: FACT_VENTAS_MERCHANDISING
+
+  - name: estrella4
+    database: DWH_REAL_MADRID
+    schema: ESTRELLA4
+    tables:
+      - name: DIM_CONTRATO_JUGADOR
+      - name: FACT_COSTE_PLANTILLA_MENSUAL
+      - name: FACT_TRANSACCIONES_MERCADO
